@@ -1,0 +1,8 @@
+body{margin:0;font-family:-apple-system,system-ui;background:#f4f6f8}
+#app{display:flex;height:100vh}
+.sidebar{width:220px;background:#111827;color:#fff;padding:16px}
+.sidebar h2{margin:0 0 12px}
+.sidebar button{display:block;width:100%;margin:6px 0;padding:10px;border-radius:8px;border:none;background:#1f2933;color:#fff;text-align:left}
+.content{flex:1;padding:16px;overflow:auto}
+.card{background:#fff;border-radius:12px;padding:12px;margin-bottom:12px}
+.hidden{display:none}
